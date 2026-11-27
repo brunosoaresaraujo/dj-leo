@@ -139,15 +139,6 @@ const WHATSAPP = '5561983018101';
 
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
-  // Spotlight on event cards
-  document.querySelectorAll('.event').forEach(card => {
-    card.addEventListener('pointermove', (e) => {
-      const r = card.getBoundingClientRect();
-      card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
-      card.style.setProperty('--my', (e.clientY - r.top) + 'px');
-    });
-  });
-
   // Lightbox
   const lb = document.getElementById('lightbox');
   const lbImg = document.getElementById('lbImg');
