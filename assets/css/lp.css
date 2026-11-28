@@ -195,8 +195,14 @@ section {
 }
 
 .nav-logo img {
-  height: 24px;
+  height: 20px;
   width: auto;
+  display: block;
+  transition: height .3s;
+}
+
+.nav.scrolled .nav-logo img {
+  height: 17px;
 }
 
 .nav-links {
@@ -1217,7 +1223,7 @@ footer .wrap {
 }
 
 footer img {
-  height: 20px;
+  height: 18px;
   width: auto;
   opacity: .85;
 }
@@ -1314,6 +1320,8 @@ footer p {
 }
 
 @media (max-width: 860px) {
+  .nav-logo img { height: 16px; }
+  .nav.scrolled .nav-logo img { height: 14px; }
   .nav-links, .nav .btn { display: none; }
   .burger { display: inline-flex; }
   .mobile-menu {
